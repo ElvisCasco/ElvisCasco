@@ -1,4 +1,4 @@
-## Hi, I'm Elvis
+## Hi, I'm Elvis Casco
 
 Quantitative economist and data scientist. Former Head of Research at the Central Bank of Honduras, currently completing the Master in Data Science for Decision Making at the Barcelona School of Economics.
 
